@@ -37,7 +37,9 @@ In order to do this we have to create a new Unity project and import the .unityp
 
 Next we need some sprites, one for the shadowcaster and one for the background.
 ![shadowcaster](https://dl.dropboxusercontent.com/u/38127392/ShadowWebGLDemo/GitHubPics/ThreePointObstacle.png)
+
 ![background](https://dl.dropboxusercontent.com/u/38127392/ShadowWebGLDemo/GitHubPics/PaperCrumpled0005_1_S.jpg)
+
 
 Now we create two sprite objects and attach the sprites we want them to have as well as naming them appropriately
 ![objects](https://dl.dropboxusercontent.com/u/38127392/ShadowWebGLDemo/GitHubPics/objects.png)
